@@ -1,3 +1,6 @@
 helloooo 
 hiii
 welcome to hefshine
+Linux
+AWS
+DevOps
